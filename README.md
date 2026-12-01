@@ -1,7 +1,7 @@
 # AI Email Assistant (n8n)
 
 **Skillinf Internship: AI Automation with n8n, Week 2**
-**Author:** Vetrivel B
+**Author:** Vetrivel Balakrishnan
 
 An n8n workflow that automatically reads incoming Gmail messages, classifies them with AI, writes a polite reply, and saves that reply as a **Gmail draft** for human review.
 
